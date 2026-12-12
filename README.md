@@ -27,6 +27,7 @@ Every entry links to a real, publicly verifiable project or documentation page w
 - [GMV Directory MCP](https://gmv.dev/mcp) - Free, zero-auth Streamable HTTP MCP server (`https://mcp.gmv.dev`, `dev.gmv/gmv-mcp`) for searching 460+ verified e-commerce AI tools (Read-only).
 - [Gorgias MCP](https://github.com/gorgias/mcp-cookbook) - Official Gorgias MCP integration guide for querying support tickets, tags, macros, and customer order threads (Read-only).
 - [Klaviyo MCP](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server) - Official Klaviyo remote MCP server connecting AI assistants to campaigns, segments, profiles, and flow metrics (Read & write).
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Qualify retail prospects and track wholesale deals with an AI agent. Remote Streamable HTTP with OAuth (Read & write).
 - [MakeBox for Etsy](https://makebox.ai/) - Remote Streamable HTTP Etsy MCP server and studio for SEO listings, product visuals, and approval-gated shop edits (Read & write, approval-gated).
 - [Medusa Cloud MCP](https://github.com/medusajs/medusa-mcp-plugin) - Official Medusa plugin exposing Medusa Cloud store orders, products, customers, and API routes to agents (Read-only).
 - [PayPal Agent Toolkit MCP](https://github.com/paypal/agent-toolkit) - Official PayPal remote MCP server for creating invoices, tracking orders, processing refunds, and inspecting disputes (Read & write).
