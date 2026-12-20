@@ -32,6 +32,7 @@ Every entry links to a real, publicly verifiable project or documentation page w
 - [Klaviyo MCP](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server) - Official Klaviyo remote MCP server connecting AI assistants to campaigns, segments, profiles, and flow metrics (Read & write).
 - [MakeBox for Etsy](https://makebox.ai/) - Remote Streamable HTTP Etsy MCP server and studio for SEO listings, product visuals, and approval-gated shop edits (Read & write, approval-gated).
 - [Medusa Cloud MCP](https://github.com/medusajs/medusa-mcp-plugin) - Official Medusa plugin exposing Medusa Cloud store orders, products, customers, and API routes to agents (Read-only).
+- [Open Shop](https://buyopenshop.com/for-agents) - Remote Streamable HTTP MCP server for searching Open Shop products, checking part fit, quoting orders and creating checkout links (Read & write).
 - [PayPal Agent Toolkit MCP](https://github.com/paypal/agent-toolkit) - Official PayPal remote MCP server for creating invoices, tracking orders, processing refunds, and inspecting disputes (Read & write).
 - [Perplexity Merchant MCP](https://github.com/perplexityai/modelcontextprotocol) - Official Perplexity MCP server for checking merchant product visibility, research citations, and catalog answers (Read-only).
 - [Razorpay MCP Server](https://github.com/razorpay/razorpay-mcp-server) - Official Razorpay MCP server for reconciling payments, settlements, refunds, and merchant order payouts (Read & write).
