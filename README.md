@@ -86,6 +86,7 @@ Every entry links to a real, publicly verifiable project or documentation page w
 - [2026–2027 E-Commerce Retail Calendar](https://gmv.dev/free-tools/ecommerce-calendar) - Interactive peak-season retail and promotional drop calendar with `.ics` export and no login required.
 - [Google & Meta Shopping Feed QA](https://gmv.dev/free-tools/shopping-feed-qa) - Browser-only Google Merchant Center and Meta Commerce feed auditor with bulk GS1 GTIN barcode validation.
 - [Inventory ABC & Reorder Calculator](https://gmv.dev/free-tools/inventory-abc-calculator) - Client-side SKU ABC classification, safety stock, and reorder point planner from CSV exports.
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Client-side 4x6 thermal shipping label cropper and SKU pick list generator for PDF packing slips (Browser-only, Read-only).
 - [Product Schema & Rich Snippets Checker](https://gmv.dev/free-tools/product-schema-checker) - Instant Product JSON-LD structured data validator checking Google Merchant listing eligibility in the browser.
 - [RFM Customer Segment Calculator](https://gmv.dev/free-tools/rfm-segment-calculator) - Local browser Recency-Frequency-Monetary cohort scorer for identifying VIP, loyal, and at-risk shoppers.
 - [Short-Form Video Ad ROAS & Break-Even CPA Calculator](https://www.spokesx.com/tools/short-form-video-ad-roas-calculator) - Browser-only DTC e-commerce and TikTok Shop video ad ROAS, break-even CPA, creative fatigue refresh, and CSV/JSON UTM calculator (Read-only).
