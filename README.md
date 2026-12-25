@@ -89,6 +89,7 @@ Every entry links to a real, publicly verifiable project or documentation page w
 - [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Client-side 4x6 thermal shipping label cropper and SKU pick list generator for PDF packing slips (Browser-only, Read-only).
 - [Product Schema & Rich Snippets Checker](https://gmv.dev/free-tools/product-schema-checker) - Instant Product JSON-LD structured data validator checking Google Merchant listing eligibility in the browser.
 - [RFM Customer Segment Calculator](https://gmv.dev/free-tools/rfm-segment-calculator) - Local browser Recency-Frequency-Monetary cohort scorer for identifying VIP, loyal, and at-risk shoppers.
+- [SellVivid Amazon Image Checker](https://sellvivid.com/tools/amazon-image-checker) - Free browser-only checker for Amazon product photo dimensions, main image background and fill; no upload or login (Read-only).
 - [Short-Form Video Ad ROAS & Break-Even CPA Calculator](https://www.spokesx.com/tools/short-form-video-ad-roas-calculator) - Browser-only DTC e-commerce and TikTok Shop video ad ROAS, break-even CPA, creative fatigue refresh, and CSV/JSON UTM calculator (Read-only).
 - [TikTok, Reels & Shorts Safe-Zone Previewer](https://gmv.dev/free-tools/tiktok-safe-zone) - Interactive 9:16 vertical video and static ad overlay checker preventing UI obstruction on TikTok, Reels, and Shorts.
 
