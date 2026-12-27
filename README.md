@@ -35,6 +35,7 @@ Every entry links to a real, publicly verifiable project or documentation page w
 - [Open Shop](https://buyopenshop.com/for-agents) - Remote Streamable HTTP MCP server for searching Open Shop products, checking part fit, quoting orders and creating checkout links (Read & write).
 - [PayPal Agent Toolkit MCP](https://github.com/paypal/agent-toolkit) - Official PayPal remote MCP server for creating invoices, tracking orders, processing refunds, and inspecting disputes (Read & write).
 - [Perplexity Merchant MCP](https://github.com/perplexityai/modelcontextprotocol) - Official Perplexity MCP server for checking merchant product visibility, research citations, and catalog answers (Read-only).
+- [PlatformDTC](https://platformdtc.com/agents/connect-your-own-agent) - Remote Streamable HTTP MCP server for selling DTC products: checkout links, orders, products, discounts, payments (Read & write, approval-gated).
 - [Razorpay MCP Server](https://github.com/razorpay/razorpay-mcp-server) - Official Razorpay MCP server for reconciling payments, settlements, refunds, and merchant order payouts (Read & write).
 - [Saleor MCP Server](https://github.com/saleor/saleor-mcp) - Official Saleor GraphQL MCP server for checking warehouse stock allocations, product catalogs, and store orders (Read-only).
 - [Ship.com MCP](https://www.ship.com/api/mcp) - Official remote Streamable HTTP MCP server for checking Ship.com orders, comparing carrier rates, and purchasing labels (Read & write).
