@@ -23,7 +23,8 @@ Every entry links to a real, publicly verifiable project or documentation page w
 - [AI ToolsHub Seller Intel MCP](https://github.com/xuan666-lab/seller-ai-mcp) - Remote Streamable HTTP MCP server that estimates Shopify AI support bills, compares seller tools and looks up MCP trust records (Read-only).
 - [Amazon SP-API MCP](https://github.com/amzn/selling-partner-agentic-toolkit) - Official Amazon Selling Partner agentic toolkit for FBA inventory, orders, and settlement reporting (Read-only).
 - [Apify Actors MCP](https://github.com/apify/apify-mcp-server) - Official remote Streamable HTTP MCP server for running e-commerce price scrapers and catalog crawlers (Read-only).
-- [commercetools Commerce MCP](https://github.com/commercetools/commerce-mcp) - Official commercetools MCP server for reviewing carts, shipping options, promotions, products, and store orders (Read & write).
+- [commercetools Commerce MCP](https://github.com/commercetools/commerce-mcp) - Official commercetools MCP server for reviewing carts, shipping options, promotions, products, and store orders (Read & 
+- [DafTipul Store Leads MCP](https://apify.com/daftipul_studio/shopify-woocommerce-store-leads-live) - Remote Streamable HTTP MCP server (via Apify MCP) that live-verifies Shopify and WooCommerce stores and returns catalog, app and public contact data (Read-only).write).
 - [Contentful MCP Server](https://github.com/contentful/contentful-mcp-server) - Official Contentful MCP server for inspecting localized product copy, content entries, and storefront assets (Read & write).
 - [Crossmart MCP](https://github.com/crossmart-io/crossmart) - Remote Streamable HTTP MCP server for managing Crossmart catalogs, listings, and orders from AI agents (Read & write).
 - [Easyship Shipping MCP](https://developers.easyship.com/docs/easyship-mcp-server) - Official Easyship MCP server for comparing carrier rates, buying shipping labels, and tracking parcels (Read & write).
