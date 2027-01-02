@@ -48,6 +48,7 @@ Every entry links to a real, publicly verifiable project or documentation page w
 ## Offline & Local Open-Source MCP Servers
 
 - [AdLoop Google Ads & GA4 MCP](https://github.com/kLOsk/adloop) - Open-source local MCP server for auditing Google Ads, GA4, and Microsoft Ads campaigns with dry-run previews (Read & write, approval-gated).
+- [Agent Storefront](https://github.com/roamloop/agent-storefront) - Local stdio MCP server and offline studio for exact SKU pricing, UCP/ACP checks, and merchant links (Read & local sandbox).
 - [Etsy Open API v3 MCP](https://github.com/aserper/etsy-mcp) - Open-source local `stdio` MCP server for managing Etsy shop listings, inventory, shipping profiles, orders, and reviews (Read & write).
 - [GA4 E-Commerce MCP](https://github.com/googleanalytics/google-analytics-mcp) - Official Google Analytics local MCP server for querying GA4 e-commerce funnels, cart drop-offs, and conversion metrics (Read-only).
 - [GMV Chargeback & Dispute MCP](https://github.com/gmvdotdev/chargeback-dispute-mcp) - Offline zero-network MIT MCP (`dev.gmv/chargeback-dispute-mcp`) for CE 3.0 evidence scoring, Visa/MC playbooks, VAMP risk, and ROI (Read-only).
